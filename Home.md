@@ -1,7 +1,9 @@
-#random text
-##random text
+# random text
+## random text
+---
 random text
-##Project Structure<br>
+---
+## Project Structure<br>
 
 ├── .vscode<br>
 ├── android<br>
