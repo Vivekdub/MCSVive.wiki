@@ -1,7 +1,7 @@
-# random text
-## random text
+## Overview
 ---
-random text
+The Aadhar Sanstha mobile application is created using Dart and Flutter. It is an app for the workers of the Aadhar Sanstha organization, to make their manual data collection and data entry tasks simpler and more efficient. The application is created to work in a no network zone as the workers of the Aadhar organization collect data from regions that have no internet connectivity. The application is available as an APK file until it is published on the Play Store and App Store. This documentation serves as a guide for new developers to understand the structure and components of the application.
+
 ---
 ## Project Structure<br>
 
